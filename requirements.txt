@@ -1,0 +1,6 @@
+numpy
+jupyter
+pandas
+keras
+tensorflow
+scikit-learn
